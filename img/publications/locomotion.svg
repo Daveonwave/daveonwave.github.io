@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Beyond Task Success</title>
+  <desc id="desc">Typographic cover for research on post-training humanoid locomotion with human preference.</desc>
+  <rect width="640" height="400" fill="#e9eef1"/>
+  <path d="M455 35v330M420 200h185" stroke="#c5d3dc" stroke-width="1"/>
+  <circle cx="510" cy="95" r="19" fill="none" stroke="#7794a6" stroke-width="3"/>
+  <path d="m508 121-16 75 42 61-8 77m-34-138-31 70-41 50m78-170-45 36-38-12m83-24 43 38 30-12" fill="none" stroke="#7794a6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="492" cy="196" r="7" fill="#315e80"/>
+  <g font-family="Arial, sans-serif" fill="#315e80">
+    <text x="36" y="55" font-size="12" letter-spacing="2">ROBOT LEARNING</text>
+    <text x="36" y="144" font-family="Georgia, serif" font-size="42">Beyond</text>
+    <text x="36" y="194" font-family="Georgia, serif" font-size="42">task success.</text>
+    <text x="36" y="251" font-size="16">Post-training locomotion</text>
+    <text x="36" y="276" font-size="16">with human preference</text>
+    <text x="36" y="358" font-size="11" letter-spacing="1">ROBOPAD · NEURIPS 2026</text>
+  </g>
+</svg>

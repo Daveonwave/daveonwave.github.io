@@ -1,485 +1,1121 @@
-<!DOCTYPE html>
-<!--
- - File              : index.html
- - Author            : Marco Mussi <marco.mussi@polimi.it>
--->
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Pagina personale - Davide Salaorni">
-        <meta name="author" content="Davide Salaorni">
-        <title>Davide Salaorni</title>
-
-        <!--<link href="css/custom.css" rel="stylesheet">-->
-        <!-- Bootstrap core CSS -->
-        <link href="css/bootstrap.min.css" rel="stylesheet">
-        <!-- Custom styles for this template -->
-        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
-        <script>
-            var nav_height = 100; // pixels
-            $(window).bind('hashchange', function(e){
-                if($(location.hash).hasClass('my-class')){
-                    scrollBy(0, nav_height);
-                }
-                return false;
-            });
-            $(document).ready(function(){
-                if($(location.hash).hasClass('my-class')){
-                    $('html,body').animate({
-                        scrollTop: $(location.hash).offset().top - nav_height - 10
-                    }, 10 );
-                }
-            });
-        </script>
-        <!-- a {color: rgb(69, 122, 251);} -->
-        <style>
-            h2 {color: rgba(123, 3, 250, 1);}
-            h3 {color: rgba(123, 3, 250, 1);}
-            h4 {color: rgba(165, 106, 241, 1);}
-            h5 {color: rgba(165, 106, 241, 1);}
-            a {color: rgba(123, 3, 250, 1);}
-        </style>
-    </head>
-    <body>
-        <!-- header -->
-        <header>
-            <!-- Fixed navbar <nav class="navbar navbar-expand-md fixed-top bg-dark bg-udc"> -->
-            <nav class="navbar navbar-expand-md fixed-top bg-light bg-udc">
-                <div class="container">
-                    <div class="col-3 mx-auto d-block">
-                        <a class="navbar-brand" href="https://davidesalaorni.github.io/"><b>Davide Salaorni</b><!-- <img src="img/udc.png" width="200" height="30" alt="UDC"> --></a>
-                    </div>
-                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
-                    <div class="collapse navbar-collapse" id="navbarNavDropdown">
-                        <ul class="navbar-nav">
-                            <li class="nav-item">
-                                <a class="nav-link" href="#news">&nbsp; News &nbsp;</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#publications">&nbsp; Publications &nbsp;</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#education">&nbsp; Education &nbsp;</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#experience">&nbsp; Experience &nbsp;</a>
-                            </li>
-                            <!--<li class="nav-item">
-                                <a class="nav-link" href="#projects">&nbsp; Projects &nbsp;</a>
-                            </li>-->
-                            <li class="nav-item">
-                                <a class="nav-link" href="#academic">&nbsp; Academic Activities &nbsp;</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#contacts">&nbsp; Contacts &nbsp;</a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </nav>
-        </header>
-        <!-- Begin page content -->
-        <main role="main" class="container">
-            <div class="row">
-                <div class="col-3 mx-auto d-block">
-                    <br><br>
-                    <div class="row mt-5 mx-auto d-block text-center">
-                        <img src="img/profile.jpg" class="img-fluid rounded-circle mb-3" alt="Profile picture">
-                        <h2>Davide Salaorni</h2>
-                        <p class="lead"><b>PhD in Information Technology</b></br>Politecnico di Milano</p>
-                    </div>
-                    <hr>
-                    <div class="row mx-auto d-block">
-                        <p><a href="https://orcid.org/0000-0001-9110-2835"><img src="img/orcid_4.png" alt="ORCID" width="26" height="26"></a>&nbsp; &nbsp;<a href="https://orcid.org/0000-0001-9110-2835">ORCID</a></p>
-                        <p><a href="https://www.github.com/Daveonwave"><img src="img/github.png" alt="GitHub" width="26" height="26"></a>&nbsp; &nbsp;<a href="https://www.github.com/Daveonwave">GitHub</a></p>
-                        <p><a href="https://www.linkedin.com/in/davidesalaorni/"><img src="img/linkedin_4.png" alt="LinkedIn" width="26" height="26"></a>&nbsp; &nbsp;<a href="https://www.linkedin.com/in/davidesalaorni/">LinkedIn</a></p>
-                        <p><a href="https://scholar.google.com/citations?user=wmkmYM8AAAAJ&hl=en"><img src="img/scholar_4.png" alt="Google Scholar" width="26" height="26"></a>&nbsp; &nbsp;<a href="https://scholar.google.com/citations?user=wmkmYM8AAAAJ&hl=en">Scholar</a></p>
-                    </div>
-                </div>
-                <div class="col-9">
-                    <br><br>
-                    <section id="aboutme" class="mt-5" align="justify">
-                        I recently obtained my Ph.D. in Information Technology at the Department of Electronics, Information and Bioengineering (DEIB) of Politecnico di Milano, under the supervision of professors <a href="https://scholar.google.com/citations?hl=it&user=xdgxRiEAAAAJ">Marcello Restelli</a> and <a href="https://scholar.google.com/citations?hl=it&user=8YH4RE4AAAAJ">Francesco Trovò</a>. </br>
-                        My main research topics revolve around artificial intelligence and machine learning, focusing on online learning and reinforcement learning conceived for real-world domains. 
-                        I received a Ph.D. scholarship financed by the Italian research center <a href="https://www.rse-web.it/en/">RSE S.p.A.</a> to develop digital twins for battery energy storage systems, integrating machine learning methods to empower real-time monitoring and optimal energy management strategies within micro-grids and renewable energy community networks.</br>
-                        At the moment I'm transitioning towards the application of reinforcement learning to robotics and embodied AI, with a particular focus on post-training and alignment frameworks.
-                        <br><br> Download my <a href="CV20260928.pdf">Extended Curriculum Vitae</a>.
-                    </section>
-
-                    <section id="news" class="mt-5">
-                        <h2 class="display-5">News</h2><hr>
-
-                        <h4 class="mt-4 mb-2">2026</h4>
-                        <ul style="padding-left: 1.2em; margin-bottom: 25px;">
-                            <li class="mb-2">
-                                New paper on post-training locomotion policies for robotic alignment accepted at <strong><a href="https://robotpad2026.github.io">RoboPAD Workshop</a> at NeurIPS 2026</strong> in Paris, France! Check out the <a href="https://openreview.net/forum?id=cDvyyhnJcn&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DNeurIPS.cc%2F2026%2FWorkshop%2FRoboPAD%2FAuthors%23your-submissions)">proceedings</a>.
-                            </li>
-                            <li class="mb-2">
-                                I've successfully defended my PhD thesis <a href="papers/phdthesis/thesis.pdf"><i>Empowering Digital Twins for Battery Energy Storage Systems with Machine Learning</i></a> and received a PhD in Information Technology!
-                            </li>
-                            <li class="mb-2">
-                                I'm joining the organizing committee for the 2026 edition of the <strong>Reinforcement Learning Summer School</strong> (<a href="https://2026.rlsummerschool.com">RLSS</a>) in Milan!
-                            </li>
-                            <li class="mb-2">
-                                I've coded the ELLIS Italy website! Check out the <a href="https://ellis-italy.org/">website</a>.
-                            </li>
-                            <li class="mb-2">
-                                Our new preprint, <i>"Learning in Markov Decision Processes with Exogenous Dynamics,"</i> is now available on <a href="https://arxiv.org/abs/2603.02862">arXiv</a>.
-                            </li>
-                        </ul>
-
-                        <h4 class="mt-4 mb-2">2025</h4>
-                        <ul style="padding-left: 1.2em; margin-bottom: 25px;">
-                            <li class="mb-2">
-                                I'm attending <a href="https://ewrl2025.github.io/">EWRL 2025</a> in Tübingen, Germany, to present our new benchmark suite for evaluating reinforcement learning in realistic domains, <strong>Gym4ReaL</strong>.
-                            </li>
-                            <li class="mb-2">
-                                Excited to be participating in the <strong>Machine Learning Summer School 2025 (MLSS)</strong> in Arequipa, Peru!
-                            </li>
-                            <li class="mb-2">
-                                One paper and one workshop paper accepted at IJCNN 2025 in Rome, Italy! I also received the <strong>IJCNN 2025 Student Travel Grant</strong> for my contribution. Check out the <a href="https://ieeexplore.ieee.org/abstract/document/11227643">proceedings</a>. I'm also chairing the session <i>Reinforcement Learning II</i>.
-                            </li>
-                            <li class="mb-2">
-                                Our paper on digital twins for battery energy storage systems has been published in the <strong>Journal of Energy Storage</strong>.
-                            </li>
-                            <li class="mb-2">
-                                I'm giving a talk on Deterministic Policy Gradient Methods at the AirLab RL3 PhD meetings at Politecnico di Milano.
-                            </li>
-                        </ul>
-                        
-                        <h4 class="mt-4 mb-2">2024</h4>
-                        <ul style="padding-left: 1.2em; margin-bottom: 25px;">
-                            <li class="mb-2">
-                                I'm attending <a href="https://ewrl.wordpress.com/past-ewrl/ewrl17-2024/e">EWRL 2024</a> in Toulouse, France. Come say hi if you are there!
-                            </li>
-                            <li class="mb-2">
-                                I'm giving a talk on Reinforcement Learning at the <strong>RSE Academy Seminar</strong> in Milan! Check out the <a href="papers/rseacademy2024/slides.pdf">slides</a>.
-                            </li>
-                            <li class="mb-2">
-                                Our paper regarding the Air Hockey Challenge 2023 has been accepted at the <strong>NeurIPS Competition Track 2023</strong> and is available <a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/12ba5de27afcff1a5c796de4a6392154-Paper-Datasets_and_Benchmarks_Track.pdf">here</a>.
-                            </li>
-                        </ul>
-
-                        <h4 class="mt-4 mb-2">2023</h4>
-                        <ul style="padding-left: 1.2em; margin-bottom: 25px;">
-                            <li class="mb-2">
-                                Transitioning from student to teacher! I'm serving as an adjunct lecturer for the Informatica B course (B.Sc. in Mechanical Engineering) at Politecnico di Milano, under the supervision of Prof. Francesco Trovò.
-                            </li>
-                            <li class="mb-2">
-                                We're participating in the <strong>Air Hockey Challenge 2023</strong>, placing in the top 5 teams! Check out the <a href="https://air-hockey-challenge.robot-learning.net/old-challenge/leaderboard">leaderboard</a>.
-                            </li>
-                            <li class="mb-2">
-                                I'm attending the <a href="https://synapsesymposium.ai/">Synapse 2023 - AI Symposium</a> in Milan, Italy!
-                            </li>
-                        </ul>
-                        
-                        <h4 class="mt-4 mb-2">2022</h4>
-                        <ul style="padding-left: 1.2em; margin-bottom: 25px;">
-                            <li class="mb-2">
-                                Leaving my position as Junior Performance Consultant at Moviri S.p.A. to start my <strong>Ph.D. at Politecnico di Milano</strong>!
-                            </li>
-                            <li class="mb-2">
-                                I'm presenting our work on optimal real-time control of water distribution systems undergoing cyber-attacks at the <strong>2nd IFAC Workshop on Control Methods for Water Resource Systems (CMWRS)</strong> in Milan, Italy.
-                            </li>
-                            <li class="mb-2">
-                                We're presenting our work on optimal real-time control of water distribution systems undergoing cyber-attacks at the <strong>EGU General Assembly 2022</strong> in Vienna, Austria.
-                            </li>
-                        </ul>
-                    </section>
-                    
-                    <section id="publications" class="mt-5">
-                        <h2 class="display-5">Publications</h2><hr>
-                        <h4>International Conferences</h4>
-                        <p>
-                            [C1] <u>Davide Salaorni</u>, Federico Bianchi, Francesco Trovò and Marcello Restelli. 
-                            A Reinforcement Learning Approach for Optimal Control in Microgrids.
-                            <i>Proceedings of the IEEE International Joint Conference on Neural Network (IJCNN)</i>, Rome, Italy. 2025.
-                            <br>
-                            <a href="https://ieeexplore.ieee.org/abstract/document/11227643">[Link]</a>
-                            <a href="papers/ijcnn2025/paper.pdf">[Paper]</a>
-                            <a href="papers/ijcnn2025/slides.pdf">[Slides]</a>
-                        </p>
-                        <p>
-                            [C2] Andrés Murillo, <u>Davide Salaorni</u>, Riccardo Taormina and Stefano Galelli. 
-                            Optimal real-time control of water distribution systems undergoing cyber-physical attacks (Abstract).
-                            <i>EGU General Assembly</i>, Vienna, Austria. 2022.
-                            <br>
-                            <a href="https://doi.org/10.5194/egusphere-egu22-11444">[Link]</a>
-                            <a href="papers/egu2022/slides.pptx" download>[Slides]</a>
-                        </p>
-                        <h4>Journals</h4>
-                        <!-- 
-                        <p>
-                            [J1] Samuele Delpero<sup>*</sup>, <u>Davide Salaorni</u><sup>*</sup>, Francesco Trovò and Marcello Restelli. 
-                            Aligning Prosumer Interests in Renewable Energy Communities through Multi-Agent Reinforcement Learning and Reward Shaping 
-                            arXiv preprint arXiv:2603.02862. 2026
-                            <br>
-                            <a href="papers/exomdp/paper.pdf">[Paper]</a>
-                            <a href="https://arxiv.org/abs/2603.02862">[arXiv]</a>
-                        </p>
-                    -->
-                        <p>
-                            [J1] <u>Davide Salaorni</u>, Federico Bianchi, Silvia Colnago, Andrea Barisione, Francesco Trovò and Marcello Restelli.
-                            A novel digital twin for battery energy storage systems in micro-grids.
-                            <i>Journal of Energy Storage</i>, Elsevier. 2025.
-                            <br>
-                            <a href="https://www.sciencedirect.com/science/article/pii/S2352152X25024582">[Link]</a>
-                            <!-- <a href="papers/TODO/paper.pdf">[Paper - To Appear]</a>-->
-                        </p>
-                        <p>
-                            [J2] Andrés Murillo, Riccardo Taormina, Nils Ole Tippenhauer, <u>Davide Salaorni</u>, Robert van Dijk, Luc Jonker, Simcha Vos, Maarten Weyns, Stefano Galelli.
-                            High-fidelity cyber and physical simulation of water distribution systems. I: Models and Data.
-                            <i>Journal of Water Resources Planning and Management</i>, ASCE. 2023.
-                            <br>
-                            <a href="https://ascelibrary.org/doi/full/10.1061/JWRMD5.WRENG-5853">[Link]</a>
-                            <!-- <a href="papers/TODO/paper.pdf">[Paper - To Appear]</a>-->
-                        </p>
-                        <h4>Workshops</h4>
-                        <p>
-                            [W1] Tommaso Felice Banfi, <u>Davide Salaorni</u>, Francesco Dorati, Gabriele Voss.
-                            Beyond Task Success: Post-Training Humanoid Locomotion with Human Preference. 
-                            <i>RoboPAD: Post-Training Adaptation of Robot Foundation Models (NeurIPS)</i>, Paris, France. 2026.
-                            <br>
-                            <a href="">[Link - To Appear]</a>
-                            <a href="">[Paper - To Appear]</a>
-                            <a href="">[Poster - To Appear]</a>
-                        </p>
-                        <p>
-                            [W2] <u>Davide Salaorni</u>, Vincenzo De Paola, Samuele Delpero, Giovanni Dispoto, Paolo Bonetti, Alessio Russo, Giuseppe Calcagno, Francesco Trovò, Matteo Papini, Alberto Maria Metelli, Marco Mussi and Marcello Restelli. 
-                            Gym4ReaL: A Benchmark Suite for Evaluating Reinforcement Learning in Realistic Domains. 
-                            <i>European Workshop on Reinforcement Learning (EWRL)</i>, Tubingen, Germany. 2025.
-                            <br>
-                            <a href="https://openreview.net/forum?id=Aomqn4nAhK">[Link]</a>
-                            <a href="papers/ewrl2025/paper.pdf">[Paper]</a>
-                            <a href="papers/ewrl2025/poster.pdf">[Poster]</a>
-                        </p>
-                        <p>
-                            [W3] Samuele Delpero, <u>Davide Salaorni</u> and Marcello Restelli. 
-                            Optimal Energy Management of Renewable Energy Communities: a Multi-Agent Reinforcement Learning Approach.
-                            <i>Machine Learning for Sustainable Power Systems (ML4SPS)</i>, ECML-PKDD, Porto, Portugal. 2025.
-                            <br>
-                            <a href="papers/ecmlpkdd2025/paper.pdf">[Paper]</a>
-                            <a href="papers/ecmlpkdd2025/slides.pptx" download>[Slides]</a>
-                        </p>
-                        <p>
-                            [W4] <u>Davide Salaorni</u>, Federico Bianchi, Francesco Trovò and Marcello Restelli. 
-                            Leveraging Reinforcement Learning for Micro-grid Optimal Control.
-                            <i> Deep Learning Techniques for Observable Smart Grid and Sustainable Energy Systems (DLT-4-OSGE)</i>, IJCNN, Rome, Italy. 2025.
-                            <br>
-                            <a href="papers/ijcnn2025/short-paper.pdf">[Paper]</a>
-                            <a href="papers/ijcnn2025/short-slides.pdf">[Slides]</a>
-                        </p>
-                        <p>
-                            [W5] <u>Davide Salaorni</u>, Andrés Murillo, Marcello Restelli and Stefano Galelli. 
-                            Optimal Real Time Control of Water Distribution System undergoing Cyber-Attacks: a Reinforcement Learning approach.
-                            <i>2nd IFAC Workshop on Control Methods for Water Resource Systems (CMWRS)</i>, Milan, Italy. 2022.
-                            <br>
-                            <a href="https://cmwrs2022.deib.polimi.it/technical-program/">[Link]</a>
-                            <!-- Add a link to the paper/slides here if you have them: -->
-                            <!-- <a href="papers/cmwrs2022/paper.pdf">[Paper]</a> -->
-                        </p>
-                        <h4>Book Chapters</h4>
-                        <p>
-                            [B1] <u>Davide Salaorni</u>, Federico Bianchi, Marcello Restelli and Francesco Trovò. 
-                            Automatic Control and Reinforcement Learning Techniques for Microgrids.
-                            <i>Advances in Digital Twin Computing and Sensor Networks</i>, Elsevier. 2026.
-                            <br>
-                            <a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443366642000174">[Link]</a>
-                            <!-- <a href="papers/TODO/paper.pdf">[Paper]</a> -->
-                        </p>
-                        <h4>Preprints</h4>
-                        <p>
-                            [P1] Davide Maran<sup>*</sup>, <u>Davide Salaorni</u><sup>*</sup> and Marcello Restelli. 
-                            Learning in Markov Decision Processes with Exogenous Dynamics. ArXiv:2603.02862. 2026
-                            <br>
-                            <a href="papers/exomdp/paper.pdf">[Paper]</a>
-                        </p>
-                        <p>
-                            [P2] <u>Davide Salaorni</u>, Vincenzo De Paola, Samuele Delpero, Giovanni Dispoto, Paolo Bonetti, Alessio Russo, Giuseppe Calcagno, Francesco Trovò, Matteo Papini, Alberto Maria Metelli, Marco Mussi and Marcello Restelli. 
-                            Gym4ReaL: A Suite for Benchmarking Real-World Reinforcement Learning. ArXiv:2507.00257. 2025.
-                            <br>
-                            <a href="papers/gym4real2025/paper.pdf">[Paper]</a>
-                        </p>
-                        <h4>Talks and Seminars</h4>
-                            [T1] <i>Deterministic Policy Gradient Methods</i>, AirLab RL3 PhD meetings, Politecnico di Milano (Feb 2025).<br>
-                            [T2] <i>An introduction to Reinforcement Learning</i>, RSE Academy Seminar, RSE S.p.A. (Mar 2024).    
-                    </section>
-
-
-                    <!-- EDUCATION -------------------------------------------------------->
-                    <section id="education" class="mt-5">
-                        <h2 class="display-5">Education</h2><hr>
-                        <p>
-                            <b>Ph.D. in Information Technology - <i>Politecnico di Milano</i>, Milan, Italy </b> (Nov 2022 - now)<br>
-                            <i>Main focus:</i> Reinforcement Learning for real-world systems with a specific focus on energy systems<br>
-                            <i>Supervisors:</i> Prof. <a href="https://scholar.google.com/citations?hl=it&user=xdgxRiEAAAAJ">Marcello Restelli</a> and Prof. <a href="https://scholar.google.com/citations?hl=it&user=8YH4RE4AAAAJ">Francesco Trovò</a><br>
-                            <i>Scholarship:</i> Financed by Ricerca sul Sistema Energetico (RSE S.p.A.)<br>
-                            <i>Relevant coursework:</i> Reinforcement Learning, Online Learning and Monitoring, Multi-Agent Learning: from Theory to Practice, Stochastic Dynamic Programming, Advanced Topics in Deep Learning: the Rise of Transformers
-                            <br>
-                            <a href="papers/phdthesis/thesis.pdf">[Thesis]</a>
-                            <a href="papers/phdthesis/slides.pdf">[Slides]</a>
-                        </p>
-                        <p>
-                            <b>M.Sc. in Computer Science and Engineering - <i>Politecnico di Milano</i>, Milan, Italy </b> (Mar 2019 - Dec 2021)<br>
-                            <i>Main focus:</i> Artificial Intelligence and Machine Learning <br>
-                            <i>Thesis:</i> <i>Optimal Real-time Control of Water Distribution Systems undergoing Cyber-Attacks: A Reinforcement Learning Approach </i><br> 
-                            <i>Supervisors:</i> Prof. <a href="https://scholar.google.com/citations?hl=it&user=xdgxRiEAAAAJ">Marcello Restelli</a> and Prof. <a href="https://scholar.google.com/citations?hl=it&user=q6nzpZwAAAAJ">Stefano Galelli</a> (Singapore University of Technology and Design)<br>
-                            <i>Relevant coursework:</i> Machine Learning, Artificial Intelligence, Game Theory, Recommender Systems, Foundations of Operational Research, Software Engineering II, Principles of Programming Languages.
-                        </p>
-                        <p>
-                            <b>B.Sc. in Engineering of Computing Systems - <i>Politecnico di Milano</i>, Milan, Italy</b> (Sep 2015 - Mar 2019) <br>
-                            <i>Relevant coursework:</i> Software Engineering, Theoretical Computer Science, Communication Networks and Internet, Computer Architecture and Operating Systems, Linear Algebra and Geometry, Logics and Algebra, Statistics and Probability, Physics.
-                        </p>
-                        <p>
-                            <b>High School Scientific Diploma - <i>Liceo Giovanni Cotta</i>, Legnago, Verona, Italy </b> (Sep 2010 - Jul 2015)<br>
-                            <i>Main Focus:</i> Scientific subjects with a focus on mathematics and physics.
-                        </p>
-                    </section>
-                    <section id="experience" class="mt-5">
-                        <h2 class="display-5">Work Experience</h2><hr>
-                        <p>
-                            <b>Founding Researcher - <i>Talos Robotics AI</i>, Milan, Italy </b> (May 2026 - Now)<br>
-                            <i>Goal:</i> Research on post-training of humanoid locomotion policies for alignment with human expectation.
-                        </p>
-                        <p>
-                            <b>Ph.D. Researcher - <i>Ricerca sul Sistema Energetico (RSE S.p.A.)</i>, Milan, Italy </b> (Nov 2022 - Nov 2025)<br>
-                            <i>Goal:</i> Development of Digital Twins for battery energy storage systems and integration with Machine Learning techniques for real-time monitoring and optimal energy management in micro-grids and renewable energy communities.
-                        </p>
-                        <p>
-                            <b>Junior Performance Consultant - <i>Moviri S.p.A.</i>, Milan, Italy </b> (Oct 2021 - Oct 2022)<br>
-                            <i>Goal:</i> As member of the Monitoring and Observability team, I was responsible for the Dynatrace platform management and customization for enterprise clients. 
-                        </p>
-                    </section>
-                    <!-- 
-                    <section id="projects" class="mt-5">
-                        <h2 class="display-5">Industrial Projects</h2><hr>
-                        <p>
-                            <b>AD cube Marketing Mix Model - <i>ML cube</i> </b> (Nov 2022 - Oct 2023)<br>
-                            <i>Focus:</i> Budget optimization in advertising, considering advertising campaigns interactions
-                        </p>
-                        <p>
-                            <b>Data-driven Optimization Marketing Mix Models for Advertising - <i>WebRanking</i> </b> (Feb 2022 - Aug 2022)<br>
-                            <i>Focus:</i> Implementation of a MMM to solve the attribution problem in digital advertising in contexts with scarce and noisy data
-                        </p>
-                        <p>
-                            <b>Dynamic Pricing for E-commerce - <i>Euroffice</i> </b> (Feb 2021 - May 2022)<br>
-                            <i>Focus:</i> Implementation of a dynamic pricing model for an e-commerce with over 20000 products
-                        </p>
-                        <p>
-                            <b>AD cube Product Release - <i>ML cube</i> </b> (Nov 2020 - Feb 2022)<br>
-                            <i>Focus:</i> Release of AD Cube, a product for advertising optimization in online campaigns
-                        </p>
-                        <p>
-                            <b>Last-mile Delivery Optimization - <i>PaxMile</i> </b> (May 2020 - Oct 2020)<br>
-                            <i>Focus:</i> Delivery allocation using Reinforcement Learning and bikers load estimation using Supervised Learning techniques
-                        </p>
-                        <p>
-                            <b>Reinforcement Learning in Smart-grids - <i>Ricerca Sistema Energetico</i> </b> (Feb 2020 - Oct 2022)<br>
-                            <i>Focus:</i> Exploit Reinforcement Learning solutions to preserve the battery State of Health in smart-grids, optimizing economic variables
-                        </p>
-                    </section> 
-                    <section id="europeanprojects" class="mt-5">
-                        <h2 class="display-5">European Projects</h2><hr>
-                        <p>
-                            <b>AI4REALNET - <i> Fundamental Research Work Package </i> </b> (Oct 2023 - now)<br>
-                            <i>Focus:</i> The scope of AI4REALNET covers the perspective of AI-based solutions addressing critical systems (electricity, railway, and air traffic management) modeled by networks that can be simulated, and are traditionally operated by humans, and where AI systems complement and augment human abilities.
-                        </p>
-                    </section>
-                    -->
-                    <section id="academic" class="mt-5">
-                        <h2 class="display-5">Research Activities</h2><hr>
-
-                        <h4>Teaching Activities</h4>
-                        <p>
-                            <b>Adjunct Lecturer Informatica B - <i>Prof. Francesco Trovò</i></b> <br>
-                            B.Sc. in Mechanical Engineering, Politecnico di Milano (Sep 2024 - Feb 2025)
-                        </p>
-                        <p>
-                            <b>Adjunct Lecturer Informatica B - <i>Prof. Francesco Trovò</i></b> <br>
-                            B.Sc. in Mechanical Engineering, Politecnico di Milano (Sep 2023 - Feb 2024)
-                        </p>    
-                        
-                       <h4>Serving as Reviewer</h4>
-                        <div class="mb-4">
-                            <strong>International Conferences and Workshops:</strong>
-                            <ul style="padding-left: 1.2em; margin-bottom: 15px;">
-                                <li>NeurIPS (2025, 2026)</li>
-                                <li>ICML (2025, 2026)</li>
-                                <li>ICLR (2026)</li>
-                                <li>IJCNN (2025)</li>
-                                <li>EWRL (2025)</li>
-                            </ul>
-                            
-                            <strong>Journals:</strong>
-                            <ul style="padding-left: 1.2em; margin-bottom: 0;">
-                                <li>TNNLS, PONE, RA-L, TMLR</li>
-                            </ul>
-                        </div>
-                        
-                        <!--
-                        <h4>M.Sc. Students Co-supervision</h4>
-                        <p>
-                            [1] Thomas Jean Bernard Bonenfant - <i>"Robot Air Hockey via Hierarchical Reinforcement Learning"</i>. Co-supervision. Supervisor: Prof. Marcello Restelli (M.Sc. in Computer Science and Engineering, Jul 2024)
-                        </p>
-                        <p>
-                            [2] Nicola Petkovic - <i>"An Online Learning and Monitoring Approach for Energy Storage Systems"</i>. Co-supervision. Supervisor: Prof. Francesco Trovò (M.Sc. in Computer Science and Engineering, Dec 2024)
-                        </p>
-                        <p>
-                            [3] Samuele Delpero - <i>"INAIA: a Multi-Agent Reinforcement Learning Approach for Incentive Allocation in Renewable Energy Communities"</i>. Co-supervision. Supervisor: Prof. Marcello Restelli (M.Sc. in Computer Science and Engineering, Oct 2025)
-                        </p>
-
-                        <h4>PhD Tutoring Activities @ Polimi</h4>
-                        <p>
-                            [1] <i>Ph.D. Manager Full-stack Webapp Development</i> - Politecnico di Milano (Jul 2024 - Mar 2025)<br>
-                            [2] <i>Ph.D. Portal FrontEnd Development</i> - Politecnico di Milano (Nov 2023 - Feb 2024)<br>
-                            [3] <i>What a Polimi’s Ph.D. student does for us?</i> - Video Recording and Editing - Politecnico di Milano (May 2023 - Mar 2024)<br>
-                            [4] <i>Ph.D. Shadowing - Am I an Innovator?</i> - Politecnico di Milano (Aug 2023)
-                        </p> 
-                        -->
-
-                    </section>
-                    <section id="contacts" class="mt-5">
-                        <h2 class="display-5">Contacts</h2><hr>
-                        <p>
-                            <!-- <b>Email </b><br><i> davide DOT salaorni AT polimi DOT it</i><br> -->
-                            <b>Email </b><br><i> davidesalaorni AT gmail DOT com</i><br>
-                            <b>Polimi Email </b><br><i> davide DOT salaorni AT polimi DOT it</i><br>
-                        </p>
-                        </p>
-                        <!--
-                        <h4>Office</h4>
-                        <p>
-                            Office 21, First Floor of Building 21 <br>
-                            Dipartimento di Elettronica, Informazione e Bioingegneria <br>
-                            Politecnico di Milano <br>
-                            Via Ponzio 34/5, Milan, 20133, Italy
-                        </p>
-                        -->
-                    </section>
-                    <br>
-                </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Davide Salaorni — researcher in reinforcement learning, robotics and machine learning for real-world systems. PhD, Politecnico di Milano."
+    />
+    <meta name="theme-color" content="#faf9f6" />
+    <title>Davide Salaorni · Researcher</title>
+    <link rel="stylesheet" href="css/custom.css" />
+    <script src="js/site.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#aboutme">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="#top">Davide Salaorni</a>
+        <nav aria-label="Main navigation">
+          <a href="#aboutme">Interests</a><a href="#news">News</a
+          ><a href="#publications">Publications</a
+          ><a href="#projects">Projects</a><a href="#talks">Talks</a>
+        </nav>
+      </div>
+    </header>
+    <main class="page">
+      <section class="hero" aria-labelledby="name">
+        <div class="hero-copy">
+          <p class="eyebrow">Reinforcement learning · Robotics · Physical AI</p>
+          <h1 id="name">Davide Salaorni</h1>
+          <p class="hero-description">
+            Applied Reinforcement Learning Researcher
+          </p>
+          <p class="affiliation">
+            PhD in Information Technology · Politecnico di Milano
+          </p>
+          <div class="hero-actions">
+            <a
+              class="button"
+              href="CV20260928.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Curriculum vitae <span aria-hidden="true">↗</span></a
+            >
+            <div class="social-links" role="group" aria-label="Find me online">
+              <a
+                href="https://scholar.google.com/citations?user=wmkmYM8AAAAJ&amp;hl=en"
+                aria-label="Google Scholar (opens in a new tab)"
+                title="Google Scholar"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="img/icons/scholar.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                />
+              </a>
+              <a
+                href="https://www.github.com/Daveonwave"
+                aria-label="GitHub (opens in a new tab)"
+                title="GitHub"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="img/github.png" alt="" width="24" height="24" />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/davidesalaorni/"
+                aria-label="LinkedIn (opens in a new tab)"
+                title="LinkedIn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="img/icons/linkedin.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                />
+              </a>
+              <a
+                href="https://orcid.org/0000-0001-9110-2835"
+                aria-label="ORCID (opens in a new tab)"
+                title="ORCID"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="img/icons/orcid.svg" alt="" width="24" height="24" />
+              </a>
             </div>
-        </main>
-        <footer class="footer">
-            <div class="container">
-                <span class="text-muted"> © 2026 - Davide Salaorni </span>
-                <br><br>
+          </div>
+        </div>
+        <figure class="portrait">
+          <img
+            src="img/profile.jpg"
+            alt="Davide Salaorni"
+            width="320"
+            height="320"
+            fetchpriority="high"
+          />
+          <figcaption>
+            <span class="location-dot" aria-hidden="true"></span> Based in
+            Milan, Italy
+          </figcaption>
+        </figure>
+      </section>
+      <div class="content-layout">
+        <aside class="sidebar" aria-label="Page sections">
+          <div class="page-index">
+            <p class="eyebrow">On this page</p>
+            <a href="#aboutme">Interests</a><a href="#news">News</a
+            ><a href="#publications">Publications</a
+            ><a href="#projects">Projects</a><a href="#talks">Talks</a
+            ><a href="#contacts">Contact</a>
+          </div>
+        </aside>
+        <div class="main-content">
+          <section id="aboutme" class="content-section">
+            <div class="section-heading">
+              <span class="section-number">01</span>
+              <h2>Interests</h2>
             </div>
-        </footer>
-        <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-        <script>window.jQuery || document.write('<script src="js/jquery-slim.min.js"><\/script>')</script>
-        <script src="js/popper.min.js"></script>
-        <script src="js/bootstrap.min.js"></script>
-        <script src="js/bibtex.js"></script>
+            <p>
+              I’m interested in reinforcement learning for real-world problems.
+              Currently I'm exploring robotics and embodied AI, and I'm
+              fine-tuning a SmolVLA at home in my spare time.
+            </p>
+            <p>
+              Previously, I obtained my PhD at Politecnico di Milano, advised by
+              <a
+                href="https://scholar.google.com/citations?hl=it&amp;user=xdgxRiEAAAAJ"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Marcello Restelli</a
+              >
+              and
+              <a
+                href="https://scholar.google.com/citations?hl=it&amp;user=8YH4RE4AAAAJ"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Francesco Trovò</a
+              >, with a scholarship financed by
+              <a
+                href="https://www.rse-web.it/en/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >RSE</a
+              >. I worked on reinforcement learning for cyber-physical systems,
+              specifically water distribution networks under cyber-attacks
+              (during Master's), and on digital twins for battery energy storage
+              systems (<a
+                href="https://www.sciencedirect.com/science/article/pii/S2352152X25024582"
+                target="_blank"
+                rel="noopener noreferrer"
+                >2025</a
+              >) within smart grid applications (<a
+                href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443366642000174"
+                target="_blank"
+                rel="noopener noreferrer"
+                >2026</a
+              >). I'm also the lead author of Gym4ReaL, a benchmark suite with
+              realistic environments for training novel reinforcement learning
+              algorithms (<a
+                href="https://github.com/daveonwave/gym4real"
+                target="_blank"
+                rel="noopener noreferrer"
+                >2025</a
+              >).
+            </p>
+            <p></p>
+            <p class="about-resources">
+              <a
+                href="papers/phdthesis/thesis.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >PhD thesis ↗</a
+              ><a
+                href="papers/phdthesis/slides.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Defense slides ↗</a
+              >
+            </p>
+          </section>
+          <section id="news" class="content-section">
+            <div class="section-heading">
+              <span class="section-number">02</span>
+              <h2>News</h2>
+            </div>
+            <div class="news-timeline">
+              <div class="news-year" role="group" aria-labelledby="news-2026">
+                <h3 id="news-2026"><time datetime="2026">2026</time></h3>
+                <ul>
+                  <li>
+                    Humanoid locomotion paper accepted at
+                    <a
+                      href="https://robotpad2026.github.io"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >RoboPAD · NeurIPS</a
+                    >.
+                    <a
+                      href="https://openreview.net/forum?id=cDvyyhnJcn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Read the paper</a
+                    >.
+                  </li>
+                  <li>
+                    Defended my PhD on
+                    <a
+                      href="papers/phdthesis/thesis.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >machine learning for battery digital twins</a
+                    >.
+                  </li>
+                  <li>
+                    Joined the organizing committee for
+                    <a
+                      href="https://2026.rlsummerschool.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >RLSS 2026</a
+                    >
+                    in Milan.
+                  </li>
+                  <li>
+                    Built the
+                    <a
+                      href="https://ellis-italy.org/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >ELLIS Italy website</a
+                    >.
+                  </li>
+                  <li>
+                    New preprint:
+                    <a
+                      href="https://arxiv.org/abs/2603.02862"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Learning in MDPs with Exogenous Dynamics</a
+                    >.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <details class="news-archive">
+              <summary>
+                <span class="news-show">Earlier updates</span
+                ><span class="news-hide">Fewer updates</span>
+                <span class="news-toggle" aria-hidden="true">+</span>
+              </summary>
+              <div class="news-timeline">
+                <div class="news-year" role="group" aria-labelledby="news-2025">
+                  <h3 id="news-2025"><time datetime="2025">2025</time></h3>
+                  <ul>
+                    <li>
+                      Presented <strong>Gym4ReaL</strong> at
+                      <a
+                        href="https://ewrl2025.github.io/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >EWRL</a
+                      >
+                      in Tübingen.
+                    </li>
+                    <li>Attended <strong>MLSS</strong> in Arequipa, Peru.</li>
+                    <li>
+                      Two papers at
+                      <a
+                        href="https://ieeexplore.ieee.org/abstract/document/11227643"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >IJCNN</a
+                      >. Received a student travel grant and chaired the
+                      Reinforcement Learning II session.
+                    </li>
+                    <li>
+                      Battery digital twin paper published in
+                      <strong>Journal of Energy Storage</strong>.
+                    </li>
+                    <li>
+                      Gave a talk on
+                      <strong>Deterministic Policy Gradient Methods</strong> at
+                      Polimi’s AirLab RL3 meetings.
+                    </li>
+                  </ul>
+                </div>
+                <div class="news-year" role="group" aria-labelledby="news-2024">
+                  <h3 id="news-2024"><time datetime="2024">2024</time></h3>
+                  <ul>
+                    <li>
+                      Attended
+                      <a
+                        href="https://ewrl.wordpress.com/past-ewrl/ewrl17-2024/e"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >EWRL</a
+                      >
+                      in Toulouse.
+                    </li>
+                    <li>
+                      Gave an <strong>RSE Academy</strong> seminar on
+                      reinforcement learning.
+                      <a
+                        href="papers/rseacademy2024/slides.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Slides</a
+                      >.
+                    </li>
+                    <li>
+                      Air Hockey Challenge paper published at
+                      <strong>NeurIPS</strong>.
+                      <a
+                        href="https://proceedings.neurips.cc/paper_files/paper/2024/file/12ba5de27afcff1a5c796de4a6392154-Paper-Datasets_and_Benchmarks_Track.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Paper</a
+                      >.
+                    </li>
+                  </ul>
+                </div>
+                <div class="news-year" role="group" aria-labelledby="news-2023">
+                  <h3 id="news-2023"><time datetime="2023">2023</time></h3>
+                  <ul>
+                    <li>
+                      Started teaching <strong>Informatica B</strong> at
+                      Politecnico di Milano with Prof. Francesco Trovò.
+                    </li>
+                    <li>
+                      Placed in the <strong>top five</strong> at the Air Hockey
+                      Challenge.
+                      <a
+                        href="https://air-hockey-challenge.robot-learning.net/old-challenge/leaderboard"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Leaderboard</a
+                      >.
+                    </li>
+                    <li>
+                      Attended
+                      <a
+                        href="https://synapsesymposium.ai/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Synapse AI Symposium</a
+                      >
+                      in Milan.
+                    </li>
+                  </ul>
+                </div>
+                <div class="news-year" role="group" aria-labelledby="news-2022">
+                  <h3 id="news-2022"><time datetime="2022">2022</time></h3>
+                  <ul>
+                    <li>
+                      Left Moviri to begin my
+                      <strong>PhD at Politecnico di Milano</strong>.
+                    </li>
+                    <li>
+                      Presented RL for water systems under cyber-attacks at
+                      <strong>IFAC CMWRS</strong>, Milan.
+                    </li>
+                    <li>
+                      Our work on water-system control has been presented at
+                      <strong>EGU General Assembly</strong>, Vienna.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </section>
+          <section id="publications" class="content-section">
+            <div class="section-heading">
+              <span class="section-number">03</span>
+              <h2>Publications</h2>
+            </div>
+            <p class="section-intro">
+              Selected work, from learning theory to real-world applications.
+            </p>
+            <article class="publication publication-featured">
+              <a
+                class="publication-image"
+                href="https://openreview.net/forum?id=cDvyyhnJcn"
+                aria-label="Read: Beyond Task Success: Post-Training Humanoid Locomotion with
+                Human Preference"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  src="img/publications/locomotion.svg"
+                  alt="Illustrated cover: Beyond Task Success, humanoid locomotion with human preference"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <div class="publication-copy">
+                <p class="paper-label">RoboPAD · NeurIPS 2026</p>
+                <h3 class="paper-title">
+                  <a
+                    href="https://openreview.net/forum?id=cDvyyhnJcn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Beyond Task Success: Post-Training Humanoid Locomotion with
+                    Human Preference</a
+                  >
+                </h3>
+                <p class="authors">
+                  Tommaso Felice Banfi, <u>Davide Salaorni</u>, Francesco
+                  Dorati, Gabriele Voss.
+                </p>
+                <p class="venue">
+                  <i
+                    >RoboPAD: Post-Training Adaptation of Robot Foundation
+                    Models (NeurIPS)</i
+                  >, Paris, France. 2026.
+                </p>
+                <div class="resources">
+                  <a
+                    href="https://openreview.net/forum?id=cDvyyhnJcn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Proceedings</a
+                  ><span class="resource-note"
+                    >Paper &amp; poster forthcoming</span
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="publication publication-featured">
+              <a
+                class="publication-image"
+                href="papers/exomdp/paper.pdf"
+                aria-label="Read: Learning in Markov Decision Processes with Exogenous Dynamics"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  src="img/publications/exogenous-dynamics.jpg"
+                  alt="Learning curves comparing exogenous-aware algorithms with baselines"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <div class="publication-copy">
+                <p class="paper-label">Preprint · 2026</p>
+                <h3 class="paper-title">
+                  <a
+                    href="papers/exomdp/paper.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Learning in Markov Decision Processes with Exogenous
+                    Dynamics</a
+                  >
+                </h3>
+                <p class="authors">
+                  Davide Maran<sup>*</sup>, <u>Davide Salaorni</u
+                  ><sup>*</sup> and Marcello Restelli.
+                </p>
+                <p class="venue">arXiv:2603.02862. 2026</p>
+                <div class="resources">
+                  <a
+                    href="https://github.com/Daveonwave/Exo-MDP"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Code</a
+                  >
+                  <a
+                    href="papers/exomdp/paper.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Paper</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="publication publication-featured">
+              <a
+                class="publication-image"
+                href="papers/gym4real2025/paper.pdf"
+                aria-label="Read: Gym4ReaL: A Suite for Benchmarking Real-World Reinforcement
+                Learning"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  src="img/projects/gym4real.jpg"
+                  alt="Gym4ReaL robotic picking environment in MuJoCo"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <div class="publication-copy">
+                <p class="paper-label">Preprint · 2025</p>
+                <h3 class="paper-title">
+                  <a
+                    href="papers/gym4real2025/paper.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Gym4ReaL: A Suite for Benchmarking Real-World Reinforcement
+                    Learning</a
+                  >
+                </h3>
+                <p class="authors">
+                  <u>Davide Salaorni</u>, Vincenzo De Paola, Samuele Delpero,
+                  Giovanni Dispoto, Paolo Bonetti, Alessio Russo, Giuseppe
+                  Calcagno, Francesco Trovò, Matteo Papini, Alberto Maria
+                  Metelli, Marco Mussi and Marcello Restelli.
+                </p>
+                <p class="venue">arXiv:2507.00257. 2025.</p>
+                <div class="resources">
+                  <a
+                    href="https://github.com/Daveonwave/gym4ReaL"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Code</a
+                  >
+                  <a
+                    href="papers/gym4real2025/paper.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Paper</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="publication publication-featured">
+              <a
+                class="publication-image"
+                href="https://www.sciencedirect.com/science/article/pii/S2352152X25024582"
+                aria-label="Read: A novel digital twin for battery energy storage systems in
+                micro-grids"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  src="img/projects/ernesto-dt.jpg"
+                  alt="ErNESTO digital twin architecture with thermal, electrical, state-of-charge and aging models"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <div class="publication-copy">
+                <p class="paper-label">Journal of Energy Storage · 2025</p>
+                <h3 class="paper-title">
+                  <a
+                    href="https://www.sciencedirect.com/science/article/pii/S2352152X25024582"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >A novel digital twin for battery energy storage systems in
+                    micro-grids</a
+                  >
+                </h3>
+                <p class="authors">
+                  <u>Davide Salaorni</u>, Federico Bianchi, Silvia Colnago,
+                  Andrea Barisione, Francesco Trovò and Marcello Restelli.
+                </p>
+                <p class="venue">
+                  <i>Journal of Energy Storage</i>, Elsevier. 2025.
+                </p>
+                <div class="resources">
+                  <a
+                    href="https://github.com/Daveonwave/ErNESTO-DT"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Code</a
+                  >
+                  <a
+                    href="https://www.sciencedirect.com/science/article/pii/S2352152X25024582"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Link</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="publication publication-featured">
+              <a
+                class="publication-image"
+                href="papers/ijcnn2025/paper.pdf"
+                aria-label="Read: A Reinforcement Learning Approach for Optimal Control in
+                Microgrids"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  src="img/publications/microgrid.jpg"
+                  alt="Diagram of energy flows among generation, demand, the grid and battery storage"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <div class="publication-copy">
+                <p class="paper-label">IJCNN · 2025</p>
+                <h3 class="paper-title">
+                  <a
+                    href="papers/ijcnn2025/paper.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >A Reinforcement Learning Approach for Optimal Control in
+                    Microgrids</a
+                  >
+                </h3>
+                <p class="authors">
+                  <u>Davide Salaorni</u>, Federico Bianchi, Francesco Trovò and
+                  Marcello Restelli.
+                </p>
+                <p class="venue">
+                  <i
+                    >Proceedings of the IEEE International Joint Conference on
+                    Neural Network (IJCNN)</i
+                  >, Rome, Italy. 2025.
+                </p>
+                <div class="resources">
+                  <a
+                    href="https://github.com/Daveonwave/ErNESTO-gym"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Code</a
+                  >
+                  <a
+                    href="https://ieeexplore.ieee.org/abstract/document/11227643"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Link</a
+                  >
+                  <a
+                    href="papers/ijcnn2025/paper.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Paper</a
+                  >
+                  <a
+                    href="papers/ijcnn2025/slides.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Slides</a
+                  >
+                </div>
+              </div>
+            </article>
 
-        <script>
-            $(document).ready(function() {
-                // Apply target="_blank" to all links EXCEPT internal anchors (#) and the top-left brand link
-                $('a:not([href^="#"]):not(.navbar-brand)').attr('target', '_blank');
-            });
-        </script>
-        <!-- Analytics -->
-        <script data-goatcounter="https://daveonwave.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    </body>
+            <details class="publication-archive">
+              <summary>
+                More publications <span class="archive-count">7</span
+                ><span aria-hidden="true">+</span>
+              </summary>
+              <div class="archive-content">
+                <article class="publication">
+                  <h4>
+                    Optimal real-time control of water distribution systems
+                    undergoing cyber-physical attacks (Abstract)
+                  </h4>
+                  <p class="authors">
+                    Andrés Murillo, <u>Davide Salaorni</u>, Riccardo Taormina
+                    and Stefano Galelli.
+                  </p>
+                  <p class="venue">
+                    <i>EGU General Assembly</i>, Vienna, Austria. 2022.
+                  </p>
+                  <div class="resources">
+                    <a
+                      href="https://doi.org/10.5194/egusphere-egu22-11444"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Link</a
+                    >
+                    <a
+                      href="papers/egu2022/slides.pptx"
+                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Slides</a
+                    >
+                  </div>
+                </article>
+                <article class="publication">
+                  <h4>
+                    High-fidelity cyber and physical simulation of water
+                    distribution systems. I: Models and Data
+                  </h4>
+                  <p class="authors">
+                    Andrés Murillo, Riccardo Taormina, Nils Ole Tippenhauer,
+                    <u>Davide Salaorni</u>, Robert van Dijk, Luc Jonker, Simcha
+                    Vos, Maarten Weyns, Stefano Galelli.
+                  </p>
+                  <p class="venue">
+                    <i>Journal of Water Resources Planning and Management</i>,
+                    ASCE. 2023.
+                  </p>
+                  <div class="resources">
+                    <a
+                      href="https://ascelibrary.org/doi/full/10.1061/JWRMD5.WRENG-5853"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Link</a
+                    >
+                  </div>
+                </article>
+                <article class="publication">
+                  <h4>
+                    Gym4ReaL: A Benchmark Suite for Evaluating Reinforcement
+                    Learning in Realistic Domains
+                  </h4>
+                  <p class="authors">
+                    <u>Davide Salaorni</u>, Vincenzo De Paola, Samuele Delpero,
+                    Giovanni Dispoto, Paolo Bonetti, Alessio Russo, Giuseppe
+                    Calcagno, Francesco Trovò, Matteo Papini, Alberto Maria
+                    Metelli, Marco Mussi and Marcello Restelli.
+                  </p>
+                  <p class="venue">
+                    <i>European Workshop on Reinforcement Learning (EWRL)</i>,
+                    Tubingen, Germany. 2025.
+                  </p>
+                  <div class="resources">
+                    <a
+                      href="https://github.com/Daveonwave/gym4ReaL"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Code</a
+                    >
+                    <a
+                      href="https://openreview.net/forum?id=Aomqn4nAhK"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Link</a
+                    >
+                    <a
+                      href="papers/ewrl2025/paper.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Paper</a
+                    >
+                    <a
+                      href="papers/ewrl2025/poster.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Poster</a
+                    >
+                  </div>
+                </article>
+                <article class="publication">
+                  <h4>
+                    Optimal Energy Management of Renewable Energy Communities: a
+                    Multi-Agent Reinforcement Learning Approach
+                  </h4>
+                  <p class="authors">
+                    Samuele Delpero, <u>Davide Salaorni</u> and Marcello
+                    Restelli.
+                  </p>
+                  <p class="venue">
+                    <i
+                      >Machine Learning for Sustainable Power Systems
+                      (ML4SPS)</i
+                    >, ECML-PKDD, Porto, Portugal. 2025.
+                  </p>
+                  <div class="resources">
+                    <a
+                      href="papers/ecmlpkdd2025/paper.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Paper</a
+                    >
+                    <a
+                      href="papers/ecmlpkdd2025/slides.pptx"
+                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Slides</a
+                    >
+                  </div>
+                </article>
+                <article class="publication">
+                  <h4>
+                    Leveraging Reinforcement Learning for Micro-grid Optimal
+                    Control
+                  </h4>
+                  <p class="authors">
+                    <u>Davide Salaorni</u>, Federico Bianchi, Francesco Trovò
+                    and Marcello Restelli.
+                  </p>
+                  <p class="venue">
+                    <i>
+                      Deep Learning Techniques for Observable Smart Grid and
+                      Sustainable Energy Systems (DLT-4-OSGE)</i
+                    >, IJCNN, Rome, Italy. 2025.
+                  </p>
+                  <div class="resources">
+                    <a
+                      href="papers/ijcnn2025/short-paper.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Paper</a
+                    >
+                    <a
+                      href="papers/ijcnn2025/short-slides.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Slides</a
+                    >
+                  </div>
+                </article>
+                <article class="publication">
+                  <h4>
+                    Optimal Real Time Control of Water Distribution System
+                    undergoing Cyber-Attacks: a Reinforcement Learning approach
+                  </h4>
+                  <p class="authors">
+                    <u>Davide Salaorni</u>, Andrés Murillo, Marcello Restelli
+                    and Stefano Galelli.
+                  </p>
+                  <p class="venue">
+                    <i
+                      >2nd IFAC Workshop on Control Methods for Water Resource
+                      Systems (CMWRS)</i
+                    >, Milan, Italy. 2022.
+                  </p>
+                  <div class="resources">
+                    <a
+                      href="https://cmwrs2022.deib.polimi.it/technical-program/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Link</a
+                    >
+                  </div>
+                </article>
+                <article class="publication">
+                  <h4>
+                    Automatic Control and Reinforcement Learning Techniques for
+                    Microgrids
+                  </h4>
+                  <p class="authors">
+                    <u>Davide Salaorni</u>, Federico Bianchi, Marcello Restelli
+                    and Francesco Trovò.
+                  </p>
+                  <p class="venue">
+                    <i>Advances in Digital Twin Computing and Sensor Networks</i
+                    >, Elsevier. 2026.
+                  </p>
+                  <div class="resources">
+                    <a
+                      href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443366642000174"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Link</a
+                    >
+                  </div>
+                </article>
+              </div>
+            </details>
+          </section>
+          <section id="projects" class="content-section">
+            <div class="section-heading">
+              <span class="section-number">04</span>
+              <h2>Projects &amp; open source</h2>
+            </div>
+            <p class="section-intro">
+              Research tools and personal experiments. Open to feedback and
+              contributions.
+            </p>
+            <div class="project-grid">
+              <article class="project-card">
+                <a
+                  class="project-image"
+                  href="https://github.com/Daveonwave/humanoid-challenge"
+                  aria-label="Explore Training SmolVLA with human demonstrations"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><img
+                    src="img/projects/human-to-robot.jpg"
+                    alt="Retargeted robot demonstration of a bowl transfer in LIBERO"
+                    width="640"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                  /><span class="image-arrow" aria-hidden="true">↗</span></a
+                >
+                <div class="project-copy">
+                  <p class="project-label">Personal project · Robot learning</p>
+                  <h3>
+                    <a
+                      href="https://github.com/Daveonwave/humanoid-challenge"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Training SmolVLA with human demonstrations</a
+                    >
+                  </h3>
+                  <p>
+                    From phone recordings to robot demonstrations in LIBERO:
+                    motion retargeting, SmolVLA fine-tuning, and analysis of
+                    where the learned policy fails.
+                  </p>
+                  <div class="project-links">
+                    <a
+                      href="https://github.com/Daveonwave/humanoid-challenge"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub ↗</a
+                    ><a
+                      href="https://github.com/Daveonwave/humanoid-challenge#see-it-in-action"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >See the demos ↗</a
+                    >
+                  </div>
+                </div>
+              </article>
+              <article class="project-card">
+                <a
+                  class="project-image"
+                  href="https://github.com/Daveonwave/gym4ReaL"
+                  aria-label="Explore Gym4ReaL"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><img
+                    src="img/projects/gym4real.jpg"
+                    alt="Simulated robot picking task from the Gym4ReaL benchmark"
+                    width="640"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                  /><span class="image-arrow" aria-hidden="true">↗</span></a
+                >
+                <div class="project-copy">
+                  <p class="project-label">
+                    Open source · Reinforcement learning
+                  </p>
+                  <h3>
+                    <a
+                      href="https://github.com/Daveonwave/gym4ReaL"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Gym4ReaL</a
+                    >
+                  </h3>
+                  <p>
+                    A Gymnasium-based benchmark suite for testing reinforcement
+                    learning in realistic domains, from energy and water systems
+                    to robotic picking.
+                  </p>
+                  <div class="project-links">
+                    <a
+                      href="https://github.com/Daveonwave/gym4ReaL"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub ↗</a
+                    ><a
+                      href="https://daveonwave.github.io/gym4ReaL/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Documentation ↗</a
+                    >
+                  </div>
+                </div>
+              </article>
+              <article class="project-card">
+                <a
+                  class="project-image"
+                  href="https://github.com/Daveonwave/ErNESTO-DT"
+                  aria-label="Explore ErNESTO Digital Twin"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><img
+                    src="img/projects/ernesto-dt.jpg"
+                    alt="Architecture of the ErNESTO battery digital twin"
+                    width="640"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                  /><span class="image-arrow" aria-hidden="true">↗</span></a
+                >
+                <div class="project-copy">
+                  <p class="project-label">Open source · Energy systems</p>
+                  <h3>
+                    <a
+                      href="https://github.com/Daveonwave/ErNESTO-DT"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >ErNESTO Digital Twin</a
+                    >
+                  </h3>
+                  <p>
+                    A modular digital twin for battery energy storage, bringing
+                    together electrical, thermal, state-of-charge, and aging
+                    models for simulation experiments.
+                  </p>
+                  <div class="project-links">
+                    <a
+                      href="https://github.com/Daveonwave/ErNESTO-DT"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub ↗</a
+                    ><a
+                      href="https://github.com/Daveonwave/ErNESTO-gym"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Explore ErNESTO-gym ↗</a
+                    >
+                  </div>
+                </div>
+              </article>
+              <article class="project-card">
+                <a
+                  class="project-image"
+                  href="https://github.com/Daveonwave/Exo-MDP"
+                  aria-label="Explore Exo-MDP"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><img
+                    src="img/projects/exo-mdp.jpg"
+                    alt="Taxi environment with stochastic traffic and passenger locations"
+                    width="640"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                  /><span class="image-arrow" aria-hidden="true">↗</span></a
+                >
+                <div class="project-copy">
+                  <p class="project-label">Research code · Learning theory</p>
+                  <h3>
+                    <a
+                      href="https://github.com/Daveonwave/Exo-MDP"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Exo-MDP</a
+                    >
+                  </h3>
+                  <p>
+                    Learning with partially controllable dynamics: algorithms
+                    and experiments in environments with exogenous signals,
+                    including taxi dispatch, elevators, and trading.
+                  </p>
+                  <div class="project-links">
+                    <a
+                      href="https://github.com/Daveonwave/Exo-MDP"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub ↗</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+            <a
+              class="all-projects"
+              href="https://github.com/Daveonwave?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              >All projects on GitHub <span aria-hidden="true">↗</span></a
+            >
+          </section>
+          <section id="talks" class="content-section">
+            <div class="section-heading">
+              <span class="section-number">05</span>
+              <h2>Talks &amp; seminars</h2>
+            </div>
+            <article class="talk">
+              <p class="talk-date">June 2026</p>
+              <div>
+                <h3>Tutoring Session: Basics of Reinforcement Learning I</h3>
+                <p>Reinforcement Learning Summer School (RLSS) · Milan</p>
+                <a
+                  href="https://2026.rlsummerschool.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >RLSS 2026 ↗</a
+                >
+              </div>
+            </article>
+            <article class="talk">
+              <p class="talk-date">February 2025</p>
+              <div>
+                <h3>Deterministic Policy Gradient Methods</h3>
+                <p>AirLab RL3 PhD meetings · Politecnico di Milano</p>
+              </div>
+            </article>
+            <article class="talk">
+              <p class="talk-date">March 2024</p>
+              <div>
+                <h3>An introduction to Reinforcement Learning</h3>
+                <p>RSE Academy Seminar · RSE S.p.A.</p>
+                <a
+                  href="papers/rseacademy2024/slides.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >View slides ↗</a
+                >
+              </div>
+            </article>
+          </section>
+          <section id="contacts" class="contact-section">
+            <p class="eyebrow">Let’s connect</p>
+            <p>For research, collaborations, or just to say hello.</p>
+            <a class="contact-email" href="mailto:davidesalaorni@gmail.com"
+              >davidesalaorni@gmail.com <span aria-hidden="true">↗</span></a
+            >
+            <p class="secondary-email">
+              Also at
+              <a href="mailto:davide.salaorni@polimi.it"
+                >davide.salaorni@polimi.it</a
+              >
+            </p>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <span>© 2026 Davide Salaorni</span><a href="#top">Back to top ↑</a>
+    </footer>
+    <script
+      data-goatcounter="https://daveonwave.goatcounter.com/count"
+      async
+      src="//gc.zgo.at/count.js"
+    ></script>
+  </body>
 </html>
